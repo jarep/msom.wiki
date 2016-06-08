@@ -7,5 +7,5 @@ O projekcie
 
 
 Instrukcja
-* [Uruchomiena projektu](https://github.com/jarep/msom/wiki/Instrukcja-uruchomienia-projektu)
-* [Użytkowania](https://github.com/jarep/msom/wiki/Instrukcja-u%C5%BCytkowania)
+* [Instrukcja uruchomienia](https://github.com/jarep/msom/wiki/Instrukcja-uruchomienia-projektu)
+* [Instrukcja użytkowania](https://github.com/jarep/msom/wiki/Instrukcja-u%C5%BCytkowania)
