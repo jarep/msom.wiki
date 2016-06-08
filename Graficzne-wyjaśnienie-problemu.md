@@ -6,5 +6,3 @@ Na strzałkach opisane są zdefiniowane przez użytkownika przepływy typów zad
 
 
 Jeżeli obraz jest nieczytelny, należy na niego kliknąć prawym przyciskiem myszy i wyobrać opcję otwarcia w nowym oknie lub zapisania.
-
-_Autor: Adam Zając_
