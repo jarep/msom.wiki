@@ -5,9 +5,9 @@
 
 Należy opracować komputerowy model systemu obsługi masowej. Model będzie zbudowany z następujących elementów: 
 
-•modułów przetwarzających odpowiedników serwerów, przetwarzających określone zadania. Moduły przetwarzające będą scharakteryzowane liczbą jednostek przetwarzających (liczba procesorów / rdzeni) oraz wydajnością (czasem przetwarzania zadania). 
-•kontrolerów - określających przepływ zadań pomiędzy różnymi modułami przetwarzającymi, 
-•zadań, które są realizowane przez system, Zadania posiadają atrybut określający rodzaj (typ) zadania, który ma wpływ na jego obsługę przez system. 
+* modułów przetwarzających odpowiedników serwerów, przetwarzających określone zadania. Moduły przetwarzające będą scharakteryzowane liczbą jednostek przetwarzających (liczba procesorów / rdzeni) oraz wydajnością (czasem przetwarzania zadania).
+* kontrolerów - określających przepływ zadań pomiędzy różnymi modułami przetwarzającymi,
+* zadań, które są realizowane przez system, Zadania posiadają atrybut określający rodzaj (typ) zadania, który ma wpływ na jego obsługę przez system. 
 
 
 
