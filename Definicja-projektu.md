@@ -18,3 +18,7 @@ Przepływ zadań w zbudowanym modelu będzie symulowany tzn. będziemy obserwowa
 
 
 Należy również opracować graficzny interfejs użytkownika pozwalający na skonstruowanie modelu oraz analizę wyników jego pracy.
+
+
+
+_Autorem zadania jest prowadzący dr hab. Michał Cieśla_
