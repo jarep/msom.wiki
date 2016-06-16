@@ -1,1 +1,2 @@
-i
+Projekt dostępny jest w postaci kodu źródłowego na repozytorium https://github.com/jarep/msom.git .
+By uruchomić projekt zalecamy skorzystanie z IDE [NetBeans](https://netbeans.org/downloads/) w wersji 8 lub nowszej z zainstalowanym serwerem GlassFish w wersji 4 lub nowszej, posiadającym [maven](https://maven.apache.org/) oraz obsługę systemu kontroli wersji.
