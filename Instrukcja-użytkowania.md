@@ -1,3 +1,11 @@
-1.  Należy stworzyć typ zadania
-    Typ zadania należy uzupełnić o nazwę oraz o trudność zadania (przekłada się na czas wykonania)
-2.  Należy dodać nowe zadanie, podać nazwę zadania.
+1.  Należy stworzyć typy zadania, podać nazwę oraz o trudność zadania (przekłada się na czas wykonania).
+2.  Dodać nowe zadania, podać nazwę zadania i jaki typ będzie on reprezentował.
+3.  Dodać Model, podać nazwę.
+4.  Stworzyć jednostki kontrolerów, podać nazwę i wybrać do jakiego modelu przypisać.
+5.  Wejść w edycje kontrolerów i dodać ścieżki przetwarzania zadań, podać do jakiego ma przesłać zadanie i zaznaczyć czy ma go przetworzyć.
+6.  Dodać moduły przetwarzające, podać nazwę modułu, liczbę rdzeni, wydajność, kontroler w jakim będzie zawarty, wybrać typy jakie przetworzy.
+7.  Ustawić w zarządzaniu modelami pierwszy kontroler, wybrać i zaktualizować.
+8.  Przejść do działu systemu przetwarzania.
+9.  Zresetować ustawienia
+10.  Wystartować symulację.
+  
