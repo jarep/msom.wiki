@@ -5,6 +5,7 @@ O projekcie
 * [Graficzne wyjaśnienie problemu](https://github.com/jarep/msom/wiki/Graficzne-wyja%C5%9Bnienie-problemu)
 * [Autorzy](https://github.com/jarep/msom/wiki/Autorzy)
 * [Schemat Bazy Danych](https://github.com/jarep/msom/wiki/Shemat-bazy-danych)
+* [Przykładowe screeny z aplikacji](https://github.com/jarep/msom/wiki/Przyk%C5%82adowe-screeny-z-aplikacji)
 
 Instrukcja
 * [Instrukcja uruchomienia](https://github.com/jarep/msom/wiki/Instrukcja-uruchomienia-projektu)
